@@ -466,12 +466,12 @@ ul {
         position: relative;
     }
 
+    /* nome ao lado da logo: centralizado ele invadia o "Aulas" do menu (22/12/2026) */
     .headerNavText {
-        flex: 0;
-        position: absolute;
-        left: 50%;
-        transform: translateX(-50%);
-        text-align: center;
+        flex: 0 0 auto;
+        margin-left: var(--16);
+        text-align: left;
+        white-space: nowrap;
         pointer-events: none;
     }
 
@@ -482,6 +482,17 @@ ul {
 
     .headerMenu {
         display: none;
+    }
+}
+
+/* tela larga: sobra espaço, o nome volta pro centro */
+@media (min-width: 1700px) {
+    .headerNavText {
+        position: absolute;
+        left: 50%;
+        margin-left: 0;
+        transform: translateX(-50%);
+        text-align: center;
     }
 }
 

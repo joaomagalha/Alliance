@@ -1,42 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.alliancemoinho.com.br/</loc>
+    <loc>https://alliancemoinho.com.br/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.alliancemoinho.com.br/iniciantes.html</loc>
+    <loc>https://alliancemoinho.com.br/iniciantes.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.alliancemoinho.com.br/intermediarios.html</loc>
+    <loc>https://alliancemoinho.com.br/intermediarios.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.alliancemoinho.com.br/avancados.html</loc>
+    <loc>https://alliancemoinho.com.br/avancados.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.alliancemoinho.com.br/kids.html</loc>
+    <loc>https://alliancemoinho.com.br/kids.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.alliancemoinho.com.br/nogi.html</loc>
+    <loc>https://alliancemoinho.com.br/nogi.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.alliancemoinho.com.br/aulasFemininas.html</loc>
+    <loc>https://alliancemoinho.com.br/aulasFemininas.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.alliancemoinho.com.br/professores.html</loc>
+    <loc>https://alliancemoinho.com.br/professores.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
